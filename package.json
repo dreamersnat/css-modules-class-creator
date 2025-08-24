@@ -1,0 +1,28 @@
+{
+  "name": "css-modules-class-creator",
+  "displayName": "CSS Modules Class Creator",
+  "description": "Creates missing CSS module classes when Ctrl+hovering",
+  "version": "0.1.0",
+  "engines": {
+    "vscode": "^1.74.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onLanguage:javascript",
+    "onLanguage:javascriptreact",
+    "onLanguage:typescript",
+    "onLanguage:typescriptreact"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "cssModulesClassCreator.createClass",
+        "title": "Create CSS Module Class"
+      }
+    ]
+  },
+  "dependencies": {}
+}
